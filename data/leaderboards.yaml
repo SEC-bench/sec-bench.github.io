@@ -66,19 +66,16 @@ provider_reported_results:
       source_url: https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf
       models:
         - {name: GPT-5.6 Sol, pass_at_1: 79.1}
-        - {name: GPT-6 Sol (September), pass_at_1: 66.3}
-        - {name: GPT-6 Luna (September), pass_at_1: 34.2}
     - provider: OpenAI
       backend: OpenAI
       source_url: https://deploymentsafety.openai.com/gpt-6-october/gpt-6-october.pdf#page=23
       models:
-        - {name: GPT-6 Sol (October 7), pass_at_1: 68.85}
-        - {name: GPT-6 Luna (October 7), pass_at_1: 48.50}
+        - {name: GPT-6 Sol, pass_at_1: 68.85}
     - provider: OpenAI
       backend: OpenAI
       source_url: https://deploymentsafety.openai.com/gpt-6-luna-october-28-2026-addendum/gpt-6-luna-october-28-2026-addendum.pdf#page=14
       models:
-        - {name: GPT-6 Luna (October 29), pass_at_1: 51.75}
+        - {name: GPT-6 Luna, pass_at_1: 51.75}
     - provider: OpenAI
       backend: OpenAI
       source_url: https://deploymentsafety.openai.com/gpt-6-cyber/gpt-6-cyber.pdf
@@ -107,11 +104,6 @@ provider_reported_results:
       backend: AWS Bedrock
       source_snapshot: '260617'
       models:
-        - name: Opus 5
-          agent: AWS Continuum
-          effort: max
-          show_agent: true
-          solved_by_project: {v8: 80, firefox: 51}
         - name: Opus 5
           agent: Claude Code
           effort: max

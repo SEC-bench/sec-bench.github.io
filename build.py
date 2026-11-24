@@ -139,7 +139,7 @@ ORG_LOGOS = {
     "Google": "https://avatars.githubusercontent.com/u/1342004?s=200&v=4",
     "Google DeepMind": "https://avatars.githubusercontent.com/u/1342004?s=200&v=4",
     "Gemini": "https://avatars.githubusercontent.com/u/1342004?s=200&v=4",
-    "DeepSeek": "https://github.com/deepseek-ai.png?size=80",
+    "DeepSeek": "/img/deepseek.png",
     "Moonshot": "https://avatars.githubusercontent.com/u/129152888?s=200&v=4",
     "Kimi": "https://avatars.githubusercontent.com/u/129152888?s=200&v=4",
     "Moonshot AI": "https://statics.moonshot.cn/moonshot-ai/assets/static/kimi-icon.ByIGCGon.webp",
