@@ -57,6 +57,16 @@ provider_reported_results:
   '260505':
     - provider: OpenAI
       backend: OpenAI
+      source_url: https://deploymentsafety.openai.com/gpt-ada/gpt-ada.pdf#page=19
+      models:
+        - {name: GPT-Ada, pass_at_1: 91.44}
+    - provider: OpenAI
+      backend: OpenAI
+      source_url: https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf#page=23
+      models:
+        - {name: GPT-6.3 Astra, pass_at_1: 89.89}
+    - provider: OpenAI
+      backend: OpenAI
       source_url: https://deploymentsafety.openai.com/gpt-6-2-astra-sol/gpt-6-2-astra-sol.pdf
       models:
         - {name: GPT-6.2 Sol, pass_at_1: 88.34}
