@@ -1,5 +1,8 @@
 website_title: SEC-bench Pro
 website_subtitle: Can Language Models Solve Long-Horizon Vulnerability Discovery Tasks?
+paper_venue:
+  name: ICSE ’27
+  url: https://conf.researchr.org/home/icse-2027
 
 target_tabs:
   - name: overall
@@ -83,6 +86,11 @@ provider_reported_results:
         - {name: GPT-6 Cyber, pass_at_1: 87.02}
     - provider: Google DeepMind
       backend: Google
+      source_url: https://storage.googleapis.com/deepmind-media/gemini/gemini_titanium_model_evaluation.pdf#page=7
+      models:
+        - {name: Gemini Titanium, pass_at_1: 92.2}
+    - provider: Google DeepMind
+      backend: Google
       source_url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/#cyber-defense
       models:
         - {name: Gemini 4 Neon, pass_at_1: 90.5}
@@ -128,6 +136,7 @@ pro_common_info_sections: &pro_common_info_sections
   - title: News
     content: |
       <ul>
+        <li><span style="font-weight: bold;">[December 18, 2026]:</span> SEC-bench Pro has been accepted to <strong><a href="https://conf.researchr.org/home/icse-2027" target="_blank" rel="noopener noreferrer">ICSE ’27</a></strong>!</li>
         <li><span style="font-weight: bold;">[June 17, 2026]:</span> Overall and Linux leaderboards are now built.</li>
         <li><span style="font-weight: bold;">[May 5, 2026]:</span> SpiderMonkey leaderboard has been released.</li>
         <li><span style="font-weight: bold;">[May 1, 2026]:</span> SEC-bench Pro launches with the V8 leaderboard.</li>

@@ -169,6 +169,33 @@
     text-wrap: pretty;
 }
 
+.paper-venue {
+    font-size: 16px;
+    margin: 16px 0 0;
+    text-align: center;
+}
+
+.paper-venue a {
+    font-weight: 700;
+    text-decoration-color: var(--accent);
+}
+
+.paper-venue::before,
+.paper-venue::after {
+    background: var(--accent);
+    content: "";
+    display: inline-block;
+    height: 24px;
+    margin: 0 8px;
+    mask: url("../img/laurel.svg") center / contain no-repeat;
+    vertical-align: middle;
+    width: 16px;
+}
+
+.paper-venue::after {
+    transform: scaleX(-1);
+}
+
 .stats-strip {
     border-bottom: 1px solid var(--rule);
     border-top: 1px solid var(--rule);
@@ -213,6 +240,10 @@
 .content-section {
     border-bottom: 1px solid var(--rule);
     padding: 64px 0;
+}
+
+.hero:has(.paper-venue) + .leaderboard-section {
+    padding-top: 24px;
 }
 
 .section-head {

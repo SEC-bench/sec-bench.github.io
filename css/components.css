@@ -1747,6 +1747,29 @@
         padding-bottom: 2px;
     }
 
+    .pro-table {
+        min-width: 0;
+    }
+
+    .pro-table th,
+    .pro-table td {
+        padding-inline: 6px;
+    }
+
+    .pro-table .rank-col {
+        width: 1%;
+    }
+
+    /* Leave room for the page gutters, rank and score before scrolling. */
+    .pro-table .model-col {
+        min-width: clamp(140px, 100vw - 184px, 250px);
+        overflow-wrap: anywhere;
+    }
+
+    .pro-table .model-name {
+        gap: 6px;
+    }
+
     .run-detail-page {
         padding: 24px 18px 56px;
     }

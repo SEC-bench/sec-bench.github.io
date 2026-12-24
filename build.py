@@ -1715,8 +1715,8 @@ def render_base_html_stdlib(
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;700&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{asset_prefix}css/core.css?v=7">
-    <link rel="stylesheet" href="{asset_prefix}css/layout.css?v=18">
-    <link rel="stylesheet" href="{asset_prefix}css/components.css?v=38">
+    <link rel="stylesheet" href="{asset_prefix}css/layout.css?v=19">
+    <link rel="stylesheet" href="{asset_prefix}css/components.css?v=39">
     <link rel="stylesheet" href="{asset_prefix}css/filters.css?v=7">
     <link rel="stylesheet" href="{asset_prefix}css/sidebar.css?v=5">
 </head>
@@ -1913,6 +1913,7 @@ def render_leaderboard_panel_stdlib(
     panel_section_description: str,
     stats: list[dict],
     version_links: list[dict] | None = None,
+    paper_venue: dict | None = None,
 ) -> str:
     is_pro = mode == "pro"
     active = default_leaderboard or (leaderboards[0]["name"] if leaderboards else "")
@@ -2050,6 +2051,11 @@ def render_leaderboard_panel_stdlib(
             f'<div class="leaderboard-content" id="{esc(lb_name)}-content" data-leaderboard-panel="{esc(lb_name)}"{style}>{table}</div>'
         )
 
+    venue_note = ""
+    if is_pro and paper_venue:
+        venue_link = nav_resource_link(paper_venue["url"], paper_venue["name"])
+        venue_note = f'<p class="paper-venue">{venue_link}</p>'
+
     section_title = str(panel_section_title or "").strip()
     section_description = str(panel_section_description or "").strip()
     section_heading = (
@@ -2068,6 +2074,7 @@ def render_leaderboard_panel_stdlib(
     <div class="container wide">
         <h1 class="title">{esc(panel_title)}</h1>
         <p class="lede">{esc(panel_subtitle)}</p>
+        {venue_note}
     </div>
 </section>
 <section class="leaderboard-section">
@@ -2111,6 +2118,7 @@ def render_index_body_stdlib(
         section_description,
         pro_stats,
         version_links or [],
+        paper_venue=leaderboards_data.get("paper_venue"),
     )
     classic_panel = ""
     if legacy_leaderboards:
